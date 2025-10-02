@@ -15,9 +15,6 @@ author = "agent"
 task = "workflow.run"
 args = "Run umschool.py"
 
-[[workflows.workflow.tasks]]
-task = "workflow.run"
-args = "Run Аня.py"
 
 [[workflows.workflow]]
 name = "Run umschool.py"
@@ -30,13 +27,6 @@ outputType = "console"
 task = "shell.exec"
 args = "python umschool.py"
 
-[[workflows.workflow]]
-name = "Run Аня.py"
-author = "agent"
-
-[[workflows.workflow.tasks]]
-task = "shell.exec"
-args = "python Аня.py"
 
 [workflows.workflow.metadata]
 outputType = "console"
