@@ -1,2 +1,1 @@
-with open('17/first.txt') as f:
-  print()
+print('2' > '10000') 
