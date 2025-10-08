@@ -1,3 +1,2 @@
-from turtle import *
 
 
