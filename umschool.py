@@ -1,4 +1,4 @@
-import Alisa
+# import Alisa
 import Anna
 # import Ksusha
 # import Dima

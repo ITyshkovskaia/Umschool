@@ -17,3 +17,6 @@
 - Run Аня.py - runs Аня.py
 
 User can select which file to run using the dropdown next to the green Run button.
+
+## Available Modules
+- Python 3.11 with turtle module support for graphics
